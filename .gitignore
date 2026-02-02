@@ -1,0 +1,74 @@
+# .gitignore - Projeto IARA V5 (Auditado)
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# --- Arquivos Temporários Office ---
+~$*
+*.tmp
+
+# --- Documentos Pessoais ---
+*.docx
+*.doc
+*.pdf
+*.xlsx
+
+# --- Orchestrator Data ---
+orchestrator_evolution/logs/*.log
+orchestrator_evolution/logs/*.csv
+orchestrator_evolution/temp/
+# Manter apenas campeões V5
+orchestrator_evolution/champions/CHAMPION_Gen*.pdb
+
+# --- Binários e Executáveis ---
+vina_1.2.5_linux_x86_64
+*.exe
+*.dll
+*.so
+
+# --- Dados Pesados ---
+*.xtc
+*.trr
+*.pdb
+*.pdbqt
+!DATA/3ODU.pdb
+
+# --- Modelos ML (muito grandes) ---
+*.pth
+*.pt
+*.h5
+*.pkl
+
+# --- Logs ---
+LOGS/
+*.log
+
+# --- Pastas Legacy ---
+CORE/
+OPUS/
+GEMINI/
+fases/
+relatorios_finais/
+
+# --- Visualizações HTML ---
+V15_*.html
+
+# --- Configs locais ---
+conf.txt
+conf_fix.txt
+
+# --- Docker (não necessário para o projeto) ---
+Dockerfile
+docker-compose.yml
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+
+# --- Arquivos específicos ---
+README_ESTRATEGIA.txt
+docking_real.log

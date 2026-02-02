@@ -1,0 +1,11 @@
+receptor = receptor.pdbqt
+center_x = -8.0
+center_y = 6.0
+center_z = -15.0
+size_x = 30
+size_y = 30
+size_z = 30
+num_modes = 1
+energy_range = 3
+exhaustiveness = 16
+cpu = 4
